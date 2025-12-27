@@ -1,0 +1,15 @@
+Options +FollowSymLinks 
+RewriteEngine on 
+
+#Redirect non-www to www
+RewriteCond %{HTTP_HOST} ^mychosenones.org [NC] 
+RewriteRule ^(.*)$ http://www.mychosenones.org/$1 [L,R=301]  
+
+Redirect 301 /about.html http://www.mychosenones.org/about/
+Redirect 301 /adoption.html http://www.mychosenones.org/adoption/
+Redirect 301 /cancel.html http://www.mychosenones.org/cancel/
+Redirect 301 /contact.html http://www.mychosenones.org/contact/
+Redirect 301 /faq.html http://www.mychosenones.org/faq/
+Redirect 301 /fostercare.html http://www.mychosenones.org/foster-care/
+Redirect 301 /makeagift.html http://www.mychosenones.org/make-a-gift/
+Redirect 301 /news.html http://www.mychosenones.org/news-events/
